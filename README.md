@@ -11,7 +11,7 @@ After:
 ![After](./after.png)
 
 ## Download
-Check the Releases tab
+Check the [Releases](https://github.com/VINXIS/Blue-Prince-Overlay-Toggle/releases) tab, then just dump that in the `BepInEx/plugins` folder
 
 ## Development
 oh also net 6.0+ i guess
